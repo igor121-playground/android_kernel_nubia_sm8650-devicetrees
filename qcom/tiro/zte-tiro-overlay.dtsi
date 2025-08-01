@@ -19,24 +19,16 @@
 	};
 
 	gpio_keys_nubia {
-		status = "okay";
+        status = "okay";
 		compatible = "gpio-keys";
 		label = "gpio-keys_nubia";
 
-		game_sw_on {
-			label = "game_sw_on";
+		game_sw {
+			label = "game_sw";
 			gpios = <&tlmm 65 0>;
-			linux,input-type = <EV_KEY>;
-			linux,code = <BTN_TRIGGER_HAPPY1>;
-			debounce-interval = <30>;
-			gpio-key,wakeup;
-		};
-
-		game_sw_off {
-			label = "game_sw_off";
-			gpios = <&tlmm 182 0>;
-			linux,input-type = <EV_KEY>;
-			linux,code = <BTN_TRIGGER_HAPPY2>;
+			gpion = <&tlmm 182 0>;
+			linux,input-type = <5>;
+			linux,code = <0x0f>;
 			debounce-interval = <30>;
 			gpio-key,wakeup;
 		};
