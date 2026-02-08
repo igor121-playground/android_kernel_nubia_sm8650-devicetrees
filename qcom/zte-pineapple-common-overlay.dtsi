@@ -423,28 +423,20 @@
 };
 
 &soc {
+	
+	nubia_game_sw {
+		status = "disabled";
+        compatible = "nubia_game_sw";
+        linux,code-on = <KEY_GREEN>;
+        linux,code-off = <KEY_RED>;
+        debounce-interval = <30>;   
+        wakeup-source;                  
+    };
+
 	gpio_keys_nubia {
-		status = "okay";
+		status = "disabled";
 		compatible = "gpio-keys";
 		label = "gpio-keys_nubia";
-
-		game_sw_on {
-			label = "game_sw_on";
-			linux,input-type = <EV_KEY>;
-			linux,code = <KEY_GREEN>;
-			debounce-interval = <30>;
-			gpio-key,wakeup;
-			oneshot;
-		};
-
-		game_sw_off {
-			label = "game_sw_off";
-			linux,input-type = <EV_KEY>;
-			linux,code = <KEY_RED>;
-			debounce-interval = <30>;
-			gpio-key,wakeup;
-			oneshot;
-		};
 	};
 
     nubia_usb_switch_dp_gpio: nubia_usb_switch_dp_gpio_ctrl {

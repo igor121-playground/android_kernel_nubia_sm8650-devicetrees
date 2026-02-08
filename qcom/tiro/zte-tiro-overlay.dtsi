@@ -17,14 +17,10 @@
 		pinctrl-1 = <&nubia_gpio_pulldown>;
 	};
 
-	gpio_keys_nubia {
-		game_sw_on {
-			gpios = <&tlmm 65 0>;
-		};
-
-		game_sw_off {
-			gpios = <&tlmm 182 0>;
-		};
+	nubia_game_sw {
+		status = "okay";
+		on-gpios = <&tlmm 65 0>;
+		off-gpios = <&tlmm 182 0>; 
 	};
 };
 

@@ -21,14 +21,10 @@
 };
 
 &soc {
-	gpio_keys_nubia {
-		game_sw_on {
-			gpios = <&tlmm 174 0>;
-		};
-
-		game_sw_off {
-			gpios = <&tlmm 182 0>;
-		};
+	nubia_game_sw {
+		status = "okay";
+		on-gpios = <&tlmm 174 0>;
+		off-gpios = <&tlmm 182 0>; 
 	};
 
     hall_sensor {
