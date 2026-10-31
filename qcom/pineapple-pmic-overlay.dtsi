@@ -203,55 +203,55 @@
 			};
 
 			skin_msm_l1: skin-msm-l1 {
-				temperature = <43000>;
-				hysteresis = <1500>;
+				temperature = <40000>;
+				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			skin_msm_l2: skin-msm-l2 {
-				temperature = <44500>;
-				hysteresis = <1500>;
+				temperature = <41500>;
+				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			skin_msm_l3: skin-msm-l3 {
-				temperature = <47000>;
-				hysteresis = <3000>;
+				temperature = <42500>;
+				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			skin_msm_l4: skin-msm-l4 {
-				temperature = <49000>;
-				hysteresis = <2500>;
+				temperature = <43500>;
+				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			skin_msm_l5: skin-msm-l5 {
-				temperature = <51000>;
-				hysteresis = <3000>;
+				temperature = <44500>;
+				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			skin_msm_l6: skin-msm-l6 {
-				temperature = <54000>;
-				hysteresis = <3000>;
+				temperature = <46000>;
+				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			skin_msm_l7: skin-msm-l7 {
-				temperature = <57000>;
-				hysteresis = <3500>;
+				temperature = <47000>;
+				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			skin_msm_l8: skin-msm-l8 {
-				temperature = <60000>;
-				hysteresis = <4000>;
+				temperature = <49000>;
+				hysteresis = <1000>;
 				type = "passive";
 			};
 
 			skin_msm_l9: skin-msm-l9 {
-				temperature = <62000>;
+				temperature = <50000>;
 				hysteresis = <4000>;
 				type = "passive";
 			};
